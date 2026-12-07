@@ -1,18 +1,15 @@
-name: Build exports and deploy site
+name: Build exports and publish site
 
 on:
   push:
     branches: [main]
-    paths-ignore: ['exports/**']
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: build-and-publish
   cancel-in-progress: true
 
 jobs:
@@ -20,35 +17,41 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - name: Install fonts for SVG rendering
-        run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core fonts-liberation
+          node-version: 22
+
+      - name: Install fonts used by the poster
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-liberation fonts-dejavu-core fontconfig
+          fc-cache -f
+
       - run: npm install --no-audit --no-fund
       - run: npm run build
       - run: npm run check
-      - name: Commit exports to the repo
+
+      - name: Commit regenerated exports to main
         run: |
-          rm -rf exports && cp -r dist/exports exports
+          rm -rf exports
+          cp -r dist/exports exports
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add exports
           git diff --cached --quiet || git commit -m "chore: regenerate poster exports [skip ci]"
           git push
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish dist to gh-pages
+        run: |
+          cd dist
+          touch .nojekyll
+          git init -q
+          git checkout -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "deploy: ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
