@@ -4,5 +4,5 @@
   "private":true,
   "type":"module",
   "scripts":{"build":"node scripts/build.mjs","check":"node scripts/check.mjs"},
-  "dependencies":{"playwright":"^1.57.0","sharp":"^0.33.5"}
+  "dependencies":{"@fontsource/fredoka":"^5.1.1","@fontsource/inter":"^5.1.1","playwright":"^1.49.1","sharp":"^0.33.5"}
 }

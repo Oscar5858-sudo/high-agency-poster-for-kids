@@ -1,17 +1,13 @@
 name: Build exports and publish site
-
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: build-and-publish
   cancel-in-progress: true
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -21,7 +17,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-audit --no-fund
-      - name: Install Chromium for Playwright
+      - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - run: npm run build
       - run: npm run check
