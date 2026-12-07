@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18in" height="24in" viewBox="0 0 1800 2400" role="img" aria-labelledby="title desc">
+  <title id="title">Press it. High Agency poster for kids</title>
+  <desc id="desc">A large red NOW button sends five ideas outward: think clearly, make it happen, build a way, start crossing, and ask why not.</desc>
+  <defs>
+    <style>
+      .navy{fill:#14213D}.cream{fill:#FAF3E3}.red{fill:#F25C42}.darkred{fill:#8C2A18}.yellow{fill:#F6C343}.blue{fill:#2B4C9B}.mint{fill:#58B09C}.white{fill:#FFFDF7}
+      .ol{stroke:#14213D;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#14213D;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+      .ray{stroke:#F6C343;stroke-width:12;stroke-linecap:round;stroke-dasharray:4 27;fill:none}
+      .display{font-family:'Arial Rounded MT Bold','Trebuchet MS',sans-serif;font-weight:900;fill:#14213D}
+      .body{font-family:'Trebuchet MS',Arial,sans-serif;font-weight:700;fill:#14213D}
+      .small{font-family:'Trebuchet MS',Arial,sans-serif;font-weight:700;fill:#14213D}
+    </style>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="12" flood-color="#14213D" flood-opacity=".28"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="22" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="buttonTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF806B"/><stop offset=".56" stop-color="#F25C42"/><stop offset="1" stop-color="#C83E28"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4769B6"/><stop offset="1" stop-color="#17306B"/></linearGradient>
+  </defs>
+
+  <rect width="1800" height="2400" fill="#FAF3E3"/>
+  <path d="M82 40h1636v2320H82z" fill="none" stroke="#F6C343" stroke-width="5" stroke-dasharray="3 24" opacity=".45"/>
+
+  <!-- Header -->
+  <text x="900" y="170" text-anchor="middle" class="display" font-size="154" letter-spacing="-5">Press it.</text>
+  <g transform="translate(900 238)">
+    <path d="M-330 0h-62M330 0h62M-368-34l-46-28M368-34l46-28M-368 34l-46 28M368 34l46 28" fill="none" stroke="#F6C343" stroke-width="14" stroke-linecap="round"/>
+    <text x="0" y="18" text-anchor="middle" class="display" font-size="61">See what happens.</text>
+  </g>
+
+  <!-- Dotted rays from NOW -->
+  <path class="ray" d="M900 1060L900 510"/>
+  <path class="ray" d="M760 1110L378 720"/>
+  <path class="ray" d="M1040 1110L1420 720"/>
+  <path class="ray" d="M760 1290L360 1570"/>
+  <path class="ray" d="M1040 1290L1450 1570"/>
+
+  <!-- Sparkles -->
+  <g class="yellow" stroke="#14213D" stroke-width="4">
+    <path d="M704 364l11 27 27 11-27 11-11 27-11-27-27-11 27-11z"/>
+    <path d="M1097 390l8 19 19 8-19 8-8 19-8-19-19-8 19-8z"/>
+    <path d="M224 914l10 24 24 10-24 10-10 24-10-24-24-10 24-10z"/>
+    <path d="M1577 925l10 24 24 10-24 10-10 24-10-24-24-10 24-10z"/>
+    <path d="M812 1735l8 19 19 8-19 8-8 19-8-19-19-8 19-8z"/>
+  </g>
+
+  <!-- 1 Lightbulb -->
+  <g transform="translate(900 482)">
+    <path d="M-138-86Q0-144 138-86L122-8Q0-46-122-8Z" class="white ol"/>
+    <circle cx="-105" cy="-58" r="25" class="red ol"/><text x="-105" y="-45" text-anchor="middle" fill="white" font-family="Arial" font-weight="900" font-size="35">1</text>
+    <text x="18" y="-41" text-anchor="middle" class="display" font-size="41">Think clear.</text>
+    <path d="M-72 74a72 72 0 1 1 144 0c0 40-27 55-42 84h-60c-15-29-42-44-42-84z" class="yellow ol" filter="url(#glow)"/>
+    <path d="M-31 158h62v42h-62z" class="white ol"/><path d="M-24 213h48" class="thin"/>
+    <path d="M0 58v91M-25 81L0 107l25-26" fill="none" class="thin"/>
+    <path d="M-114 55h-38M114 55h38M-91-9l-28-26M91-9l28-26M0-44v-39" fill="none" stroke="#F6C343" stroke-width="12" stroke-linecap="round"/>
+    <text x="0" y="272" text-anchor="middle" class="body" font-size="29"><tspan x="0">What's really going on?</tspan><tspan x="0" dy="39">Say it simply.</tspan><tspan x="0" dy="39">It's OK to disagree.</tspan></text>
+  </g>
+
+  <!-- 2 Rocket -->
+  <g transform="translate(330 620)">
+    <path d="M-164-72Q0-126 164-72L147 0Q0-37-147 0Z" class="white ol"/>
+    <circle cx="-132" cy="-49" r="25" class="red ol"/><text x="-132" y="-36" text-anchor="middle" fill="white" font-family="Arial" font-weight="900" font-size="35">2</text>
+    <text x="22" y="-28" text-anchor="middle" class="display" font-size="38">Make it happen.</text>
+    <g transform="rotate(-28 0 180)">
+      <path d="M0 38C80 110 83 236 0 326C-83 236-80 110 0 38Z" class="blue ol"/>
+      <path d="M0 38C42 92 48 239 0 326" fill="#5D83D6" stroke="#14213D" stroke-width="9"/>
+      <circle cx="0" cy="161" r="39" class="white ol"/><circle cx="0" cy="161" r="21" class="yellow"/>
+      <path d="M-57 243l-70 86 94-28M57 243l70 86-94-28" class="red ol"/>
+      <path d="M-24 323L0 408l24-85" class="yellow ol"/><path d="M-10 325L0 372l10-47" class="red"/>
+    </g>
+    <path d="M-70 409c-58 8-94 37-111 75 55-18 96-13 124 13M69 411c57 3 95 28 118 63-57-11-97-1-122 29" fill="#FFFDF7" class="thin"/>
+    <text x="0" y="552" text-anchor="middle" class="body" font-size="31"><tspan x="0">Don't wait for life.</tspan><tspan x="0" dy="42">Go happen to it.</tspan></text>
+  </g>
+
+  <!-- 3 Ladder -->
+  <g transform="translate(1470 620)">
+    <path d="M-172-72Q0-126 172-72L153 0Q0-37-153 0Z" class="white ol"/>
+    <circle cx="-140" cy="-49" r="25" class="red ol"/><text x="-140" y="-36" text-anchor="middle" fill="white" font-family="Arial" font-weight="900" font-size="35">3</text>
+    <text x="22" y="-28" text-anchor="middle" class="display" font-size="37">Stuck? Build a way.</text>
+    <path d="M-99 400L45 85M35 425L178 110" fill="none" stroke="#14213D" stroke-width="34" stroke-linecap="round"/>
+    <path d="M-87 365L50 393M-54 294L82 323M-21 224L115 252M11 153L147 181" fill="none" stroke="#F6C343" stroke-width="25" stroke-linecap="round"/>
+    <path d="M-160 198q42-52 85 0q37-41 75 0q-5 37-80 37h-38q-49-2-42-37z" class="white thin"/>
+    <path d="M67 47q35-45 72 0q34-34 66 0q-3 33-70 33H103q-42-2-36-33z" class="white thin"/>
+    <path d="M-158 454q50-80 89-25q43-90 87 0q36-47 71 25z" class="mint ol"/>
+    <text x="0" y="540" text-anchor="middle" class="body" font-size="29"><tspan x="0">If it doesn't break</tspan><tspan x="0" dy="39">the laws of physics,</tspan><tspan x="0" dy="39">it can be solved.</tspan></text>
+  </g>
+
+  <!-- Central button -->
+  <g transform="translate(900 1190)" filter="url(#shadow)">
+    <ellipse cx="0" cy="118" rx="245" ry="112" fill="#0E1730"/>
+    <path d="M-250 25v100c0 76 112 137 250 137s250-61 250-137V25z" fill="url(#metal)" class="ol"/>
+    <ellipse cx="0" cy="26" rx="250" ry="137" fill="#5D83D6" class="ol"/>
+    <ellipse cx="0" cy="18" rx="205" ry="112" fill="#8C2A18" class="ol"/>
+    <path d="M-205-25v43c0 62 92 112 205 112s205-50 205-112v-43z" class="darkred ol"/>
+    <ellipse cx="0" cy="-27" rx="205" ry="112" fill="url(#buttonTop)" class="ol"/>
+    <ellipse cx="-50" cy="-68" rx="82" ry="27" fill="#FFD5CC" opacity=".45" transform="rotate(-10)"/>
+    <text x="0" y="8" text-anchor="middle" fill="#FFFDF7" stroke="#8C2A18" stroke-width="7" paint-order="stroke" font-family="Arial Rounded MT Bold,Trebuchet MS,sans-serif" font-size="103" font-weight="900">NOW!</text>
+  </g>
+
+  <!-- 4 Bridge -->
+  <g transform="translate(350 1480)">
+    <path d="M-188-85Q0-143 188-85L166 1Q0-43-166 1Z" class="white ol"/>
+    <circle cx="-154" cy="-57" r="25" class="red ol"/><text x="-154" y="-44" text-anchor="middle" fill="white" font-family="Arial" font-weight="900" font-size="35">4</text>
+    <text x="26" y="-47" text-anchor="middle" class="display" font-size="33"><tspan x="26">No adults. No normal.</tspan><tspan x="26" dy="38">Only now.</tspan></text>
+    <path d="M-230 310Q0 155 230 310" fill="none" stroke="#8C2A18" stroke-width="30"/>
+    <path d="M-232 344H232" fill="none" stroke="#14213D" stroke-width="28"/>
+    <path d="M-202 338V118M202 338V118M-215 148h26M189 148h26" fill="none" stroke="#F25C42" stroke-width="30" stroke-linecap="round"/>
+    <path d="M-202 151Q0 360 202 151" fill="none" stroke="#14213D" stroke-width="10"/>
+    <path d="M-154 198v128M-103 244v79M-51 275v48M0 286v37M51 275v48M103 244v79M154 198v128" fill="none" stroke="#14213D" stroke-width="8"/>
+    <path d="M-252 348q29-71 66-19q32-77 75 17M252 348q-29-71-66-19q-32-77-75 17" class="mint ol"/>
+    <text x="0" y="435" text-anchor="middle" class="body" font-size="29"><tspan x="0">Nobody has it all figured out.</tspan><tspan x="0" dy="40">Start crossing.</tspan></text>
+  </g>
+
+  <!-- 5 Why not -->
+  <g transform="translate(1450 1480)">
+    <path d="M-151-85Q0-140 151-85L135-5Q0-43-135-5Z" class="white ol"/>
+    <circle cx="-120" cy="-58" r="25" class="red ol"/><text x="-120" y="-45" text-anchor="middle" fill="white" font-family="Arial" font-weight="900" font-size="35">5</text>
+    <text x="18" y="-47" text-anchor="middle" class="display" font-size="43">Why not?</text>
+    <path d="M-198 70q0-64 64-64h258q64 0 64 64v193q0 64-64 64H33l-95 82 17-82h-89q-64 0-64-64z" fill="#D9EBFF" class="ol"/>
+    <text x="-3" y="159" text-anchor="middle" class="display" font-size="76"><tspan x="-3">Why</tspan><tspan x="-3" dy="82">not?</tspan></text>
+    <text x="0" y="477" text-anchor="middle" class="body" font-size="26"><tspan x="0">“I need permission” → Who says?</tspan><tspan x="0" dy="38">“It's too big” → What's the</tspan><tspan x="0" dy="38">smallest first step?</tspan><tspan x="0" dy="38">“Later” → Now.</tspan></text>
+  </g>
+
+  <!-- Closing -->
+  <g transform="translate(900 2075)">
+    <path d="M-575 30h-110M575 30h110M-620-10l-65-38M620-10l65-38M-620 70l-65 38M620 70l65 38" fill="none" stroke="#F6C343" stroke-width="16" stroke-linecap="round"/>
+    <text x="0" y="0" text-anchor="middle" class="display" font-size="91"><tspan x="0">Nobody is going to</tspan><tspan x="0" dy="96">press it for you.</tspan></text>
+  </g>
+
+  <!-- Enlarged print-readable credit footer -->
+  <g transform="translate(900 2290)">
+    <rect x="-745" y="-63" width="1490" height="126" rx="40" fill="#FFFDF7" stroke="#14213D" stroke-width="7"/>
+    <text x="0" y="-8" text-anchor="middle" class="small" font-size="34">Inspired by George Mack's “High Agency in 30 Minutes” - highagency.com</text>
+    <text x="0" y="38" text-anchor="middle" class="small" font-size="27">Free to print and share · Made for the poidh High Agency bounty</text>
+  </g>
+</svg>
