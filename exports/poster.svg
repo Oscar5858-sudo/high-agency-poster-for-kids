@@ -1,174 +1,175 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="18in" height="24in" viewBox="0 0 1800 2400" role="img" aria-labelledby="title desc">
-  <title id="title">Press it. High Agency poster for kids</title>
-  <desc id="desc">A large red NOW button sends five high-agency ideas outward: think clearly, make it happen, build a way, start crossing, and ask why not.</desc>
-  <defs>
-    <style>
-      .navy{fill:#14213D}.cream{fill:#FAF3E3}.red{fill:#F25C42}.darkred{fill:#8C2A18}.yellow{fill:#F6C343}.blue{fill:#2B4C9B}.mint{fill:#58B09C}.white{fill:#FFFDF7}.water{fill:#9BD7F6}.wood{fill:#B66A2B}.grass{fill:#65B85A}
-      .ol{stroke:#14213D;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#14213D;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.fine{stroke:#14213D;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-      .ray{stroke:#F6C343;stroke-width:12;stroke-linecap:round;stroke-dasharray:3 28;fill:none;opacity:.9}
-      .display{font-family:'Arial Rounded MT Bold','Fredoka','Baloo 2','Liberation Sans','DejaVu Sans',Arial,sans-serif;font-weight:800;fill:#14213D}
-      .body{font-family:'Liberation Sans','DejaVu Sans',Arial,sans-serif;font-weight:700;fill:#14213D}
-      .small{font-family:'Liberation Sans','DejaVu Sans',Arial,sans-serif;font-weight:700;fill:#14213D}
-      .num{font-family:'Liberation Sans','DejaVu Sans',Arial,sans-serif;font-weight:900;fill:#FFFDF7}
-      .label{font-family:'Arial Rounded MT Bold','Fredoka','Baloo 2','Liberation Sans','DejaVu Sans',Arial,sans-serif;font-weight:900;fill:#14213D}
-    </style>
-    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="12" flood-color="#14213D" flood-opacity=".28"/></filter>
-    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="7" stdDeviation="4" flood-color="#14213D" flood-opacity=".18"/></filter>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="17" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <linearGradient id="buttonTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF826E"/><stop offset=".54" stop-color="#F25C42"/><stop offset="1" stop-color="#C83E28"/></linearGradient>
-    <linearGradient id="buttonSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E45239"/><stop offset="1" stop-color="#8C2A18"/></linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5D83D6"/><stop offset="1" stop-color="#17306B"/></linearGradient>
-  </defs>
+<title id="title">Press it. High Agency poster for kids</title>
+<desc id="desc">A large red NOW button sends five illustrated High Agency lessons outward, each with a kid line, a lesson and an action to try today.</desc>
+<defs>
+<style>
+.ink{fill:#14213D}.cream{fill:#FAF3E3}.paper{fill:#FFFDF7}.red{fill:#F25C42}.darkred{fill:#8C2A18}.yellow{fill:#F6C343}.blue{fill:#2B4C9B}.mint{fill:#58B09C}.water{fill:#9BD7F6}.wood{fill:#B66A2B}.grass{fill:#65B85A}
+.ol{stroke:#14213D;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#14213D;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.fine{stroke:#14213D;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.ray{stroke:#F6C343;stroke-width:11;stroke-linecap:round;stroke-dasharray:3 25;fill:none}
+.display{font-family:'Arial Rounded MT Bold','Fredoka','DejaVu Sans',Arial,sans-serif;font-weight:900;fill:#14213D}.body{font-family:'DejaVu Sans','Liberation Sans',Arial,sans-serif;font-weight:600;fill:#14213D}.bold{font-family:'DejaVu Sans','Liberation Sans',Arial,sans-serif;font-weight:800;fill:#14213D}.whiteText{font-family:'DejaVu Sans','Liberation Sans',Arial,sans-serif;font-weight:800;fill:#FFFDF7}
+</style>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="7" flood-color="#14213D" flood-opacity=".22"/></filter>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="buttonTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8B76"/><stop offset=".58" stop-color="#F25C42"/><stop offset="1" stop-color="#C83E28"/></linearGradient>
+<linearGradient id="buttonSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E45239"/><stop offset="1" stop-color="#8C2A18"/></linearGradient>
+</defs>
 
-  <rect width="1800" height="2400" fill="#FAF3E3"/>
-  <path d="M82 40h1636v2320H82z" fill="none" stroke="#F6C343" stroke-width="5" stroke-dasharray="3 24" opacity=".42"/>
+<rect width="1800" height="2400" fill="#FAF3E3"/>
+<rect x="48" y="48" width="1704" height="2304" rx="34" fill="none" stroke="#F6C343" stroke-width="5" stroke-dasharray="4 24" opacity=".5"/>
 
-  <!-- Header -->
-  <text x="900" y="168" text-anchor="middle" class="display" font-size="150" letter-spacing="-4">Press it.</text>
-  <g transform="translate(900 238)">
-    <path d="M-360 0h-64M360 0h64M-396-34l-48-28M396-34l48-28M-396 34l-48 28M396 34l48 28" fill="none" stroke="#F6C343" stroke-width="14" stroke-linecap="round"/>
-    <text x="0" y="18" text-anchor="middle" class="display" font-size="57">See what happens.</text>
-  </g>
+<!-- Header -->
+<text x="900" y="142" text-anchor="middle" class="display" font-size="128">Press it.</text>
+<text x="900" y="207" text-anchor="middle" class="display" font-size="50">See what happens.</text>
+<path d="M520 180h-90M1280 180h90M476 150l-55-30M1324 150l55-30M476 210l-55 30M1324 210l55 30" stroke="#F6C343" stroke-width="12" stroke-linecap="round"/>
 
-  <!-- Dotted connecting rays from the NOW button. Drawn first so art sits on top; endpoints kept clear of all text. -->
-  <path class="ray" d="M900 1030L900 852"/>
-  <path class="ray" d="M772 1118L452 772"/>
-  <path class="ray" d="M1028 1118L1452 772"/>
-  <path class="ray" d="M778 1272L452 1512"/>
-  <path class="ray" d="M1022 1272L1430 1512"/>
+<!-- Burst rays behind cards -->
+<path class="ray" d="M900 1020L340 390"/><path class="ray" d="M900 1020V390"/><path class="ray" d="M900 1020L1460 390"/>
+<path class="ray" d="M900 1020L465 1270"/><path class="ray" d="M900 1020L1335 1270"/>
+<g fill="#F6C343" stroke="#14213D" stroke-width="3">
+<path d="M612 960l10 24 24 10-24 10-10 24-10-24-24-10 24-10z"/><path d="M1188 960l10 24 24 10-24 10-10 24-10-24-24-10 24-10z"/>
+<path d="M760 1060l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/><path d="M1040 1060l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+</g>
 
-  <!-- Background sparks, placed only in empty space -->
-  <g stroke="#14213D" stroke-width="4" fill="#F6C343">
-    <path d="M690 360l11 27 27 11-27 11-11 27-11-27-27-11 27-11z"/>
-    <path d="M1118 360l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
-    <path d="M196 980l10 25 25 10-25 10-10 25-10-25-25-10 25-10z"/>
-    <path d="M1600 980l10 25 25 10-25 10-10 25-10-25-25-10 25-10z"/>
-    <path d="M812 1744l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
-    <path d="M1060 1930l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
-    <path d="M640 960l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
-    <path d="M1160 960l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
-  </g>
+<!-- Card 1 -->
+<g>
+<rect x="80" y="260" width="520" height="660" rx="34" class="paper ol" filter="url(#shadow)"/>
+<circle cx="130" cy="310" r="30" class="red ol"/><text x="130" y="322" text-anchor="middle" class="whiteText" font-size="34">1</text>
+<!-- glowing lightbulb -->
+<g transform="translate(340 355)">
+<circle r="105" fill="#F6C343" opacity=".2" filter="url(#glow)"/>
+<g stroke="#F6C343" stroke-width="10" stroke-linecap="round"><path d="M0-120v-32M-95-83l-25-25M95-83l25-25M-130 10h-34M130 10h34"/></g>
+<path d="M-66 2a66 66 0 1 1 132 0c0 36-25 52-40 80h-52C-41 54-66 38-66 2z" class="yellow ol"/>
+<ellipse cx="-25" cy="-23" rx="15" ry="23" fill="#FFF7D6" opacity=".85"/>
+<path d="M-30 82h60v27h-60zM-25 120h50" class="paper ol"/>
+<path d="M0-8v52M-20 20L0 39l20-19" fill="none" class="thin"/>
+</g>
+<text x="340" y="515" text-anchor="middle" class="display" font-size="44">Think clear.</text>
+<text x="120" y="570" class="bold" font-size="29">Learn it:</text>
+<text x="120" y="607" class="body" font-size="29"><tspan x="120">Say the problem in one simple</tspan><tspan x="120" dy="37">sentence.</tspan></text>
+<rect x="112" y="670" width="456" height="105" rx="18" fill="#FFF4C6" stroke="#F6C343" stroke-width="5"/>
+<text x="132" y="704" class="bold" font-size="26">Example:</text>
+<text x="132" y="738" class="body" font-size="26"><tspan x="132">“I don't want to go to school” →</tspan><tspan x="132" dy="32">“I'm scared of tomorrow's test.”</tspan></text>
+<text x="120" y="823" class="bold" font-size="29">Try it:</text>
+<text x="120" y="865" class="body" font-size="29">“The real problem is ______.”</text>
+</g>
 
-  <!-- 1 Lightbulb (top centre) -->
-  <g transform="translate(900 330)">
-    <g filter="url(#softShadow)">
-      <rect x="-220" y="-46" width="440" height="92" rx="46" class="white ol"/>
-      <circle cx="-214" cy="0" r="34" class="red ol"/>
-      <text x="-214" y="13" text-anchor="middle" class="num" font-size="38">1</text>
-      <text x="14" y="15" text-anchor="middle" class="label" font-size="42">Think clear.</text>
-    </g>
-    <circle cx="0" cy="196" r="126" fill="#F6C343" opacity=".22" filter="url(#glow)"/>
-    <g stroke="#F6C343" stroke-width="13" stroke-linecap="round">
-      <path d="M-150 150h-46M150 150h46M-150 238l-40 22M150 238l40 22M-120 96l-30-20M120 96l30-20"/>
-    </g>
-    <path d="M-86 188a86 86 0 1 1 172 0c0 46-31 66-50 101h-72c-19-35-50-55-50-101z" class="yellow ol"/>
-    <ellipse cx="-34" cy="156" rx="20" ry="30" fill="#FFF3C6" opacity=".7"/>
-    <path d="M-42 289h84v30h-84z" class="white ol"/>
-    <path d="M-38 334h76M-32 353h64" class="thin"/>
-    <path d="M0 171v70M-26 202l26 24 26-24" fill="none" class="thin"/>
-    <text x="0" y="408" text-anchor="middle" class="body" font-size="30"><tspan x="0">What's really going on?</tspan><tspan x="0" dy="40">Say it simply.</tspan><tspan x="0" dy="40">It's OK to disagree.</tspan></text>
-  </g>
+<!-- Card 2 -->
+<g>
+<rect x="640" y="260" width="520" height="660" rx="34" class="paper ol" filter="url(#shadow)"/>
+<circle cx="690" cy="310" r="30" class="red ol"/><text x="690" y="322" text-anchor="middle" class="whiteText" font-size="34">2</text>
+<!-- rocket -->
+<g transform="translate(900 350)">
+<path d="M0-104C60-58 72 28 32 93h-64C-72 28-60-58 0-104z" class="blue ol"/>
+<path d="M0-104c26 30 35 117 16 197H0z" fill="#5D83D6"/>
+<circle cy="-8" r="29" class="paper ol"/><circle cy="-8" r="15" class="yellow"/>
+<path d="M-34 53l-58 62 65-22zM34 53l58 62-65-22z" class="red ol"/>
+<path d="M-24 92C-18 132-8 157 0 176c8-19 18-44 24-84z" class="yellow ol"/><path d="M-10 94c3 25 7 42 10 54 3-12 7-29 10-54z" class="red"/>
+<g class="paper ol"><circle cx="-56" cy="177" r="27"/><circle cx="-15" cy="188" r="36"/><circle cx="30" cy="179" r="30"/><circle cx="67" cy="191" r="23"/></g>
+</g>
+<text x="900" y="515" text-anchor="middle" class="display" font-size="42">Make it happen.</text>
+<text x="680" y="570" class="bold" font-size="29">Learn it:</text>
+<text x="680" y="607" class="body" font-size="29"><tspan x="680">Don't wait to be told. Pick one</tspan><tspan x="680" dy="37">thing and start in 2 minutes.</tspan></text>
+<rect x="672" y="670" width="456" height="105" rx="18" fill="#DDE8FF" stroke="#2B4C9B" stroke-width="5"/>
+<text x="692" y="704" class="bold" font-size="26">Example:</text>
+<text x="692" y="738" class="body" font-size="26"><tspan x="692">Want a lemonade stand? Get a</tspan><tspan x="692" dy="32">table, a cup, and a sign.</tspan></text>
+<text x="680" y="823" class="bold" font-size="29">Try it:</text>
+<text x="680" y="865" class="body" font-size="29">“My smallest first step is ____.”</text>
+</g>
 
-  <!-- 2 Rocket (upper left) -->
-  <g transform="translate(345 560)">
-    <g filter="url(#softShadow)">
-      <rect x="-235" y="-46" width="470" height="92" rx="46" class="white ol"/>
-      <circle cx="-229" cy="0" r="34" class="red ol"/>
-      <text x="-229" y="13" text-anchor="middle" class="num" font-size="38">2</text>
-      <text x="18" y="14" text-anchor="middle" class="label" font-size="37">Make it happen.</text>
-    </g>
-    <g transform="translate(0 150)">
-      <path d="M0 70C70 130 70 250 40 300H-40C-70 250-70 130 0 70Z" class="blue ol"/>
-      <path d="M0 70C40 120 45 250 20 300H0Z" fill="#5D83D6"/>
-      <path d="M0 70C-14 86-22 104-24 120C-8 112 8 112 24 120C22 104 14 86 0 70Z" class="red ol"/>
-      <circle cx="0" cy="172" r="40" class="white ol"/><circle cx="0" cy="172" r="22" class="yellow"/>
-      <path d="M-40 250L-94 322L-40 300Z" class="red ol"/>
-      <path d="M40 250L94 322L40 300Z" class="red ol"/>
-      <path d="M-26 300C-20 350-10 384 0 410C10 384 20 350 26 300Z" class="yellow ol"/>
-      <path d="M-12 304C-8 338-4 360 0 380C4 360 8 338 12 304Z" class="red"/>
-    </g>
-    <g stroke="#F6C343" stroke-width="11" stroke-linecap="round"><path d="M-130 300h-50M-120 350h-70M130 300h50M120 350h70"/></g>
-    <g class="white ol"><circle cx="-74" cy="476" r="34"/><circle cx="-24" cy="498" r="42"/><circle cx="32" cy="482" r="34"/><circle cx="80" cy="500" r="27"/></g>
-    <text x="0" y="602" text-anchor="middle" class="body" font-size="31"><tspan x="0">Don't wait for life.</tspan><tspan x="0" dy="41">Go happen to it.</tspan></text>
-  </g>
+<!-- Card 3 -->
+<g>
+<rect x="1200" y="260" width="520" height="660" rx="34" class="paper ol" filter="url(#shadow)"/>
+<circle cx="1250" cy="310" r="30" class="red ol"/><text x="1250" y="322" text-anchor="middle" class="whiteText" font-size="34">3</text>
+<!-- ladder on grass and clouds -->
+<g transform="translate(1460 352)">
+<g class="paper ol"><path d="M-190-68q0-25 27-25q8-23 34-23q25 0 34 23q27 0 27 25z"/><path d="M92-40q0-22 23-22q7-19 29-19q22 0 29 19q23 0 23 22z"/></g>
+<path d="M-190 112q35-48 70-12q35-57 74-5q39-56 78 2q36-41 78 15v35h-300z" class="grass ol"/>
+<path d="M-42-80V126M42-80V126" stroke="#14213D" stroke-width="32" stroke-linecap="round"/><path d="M-42-80V126M42-80V126" stroke="#B66A2B" stroke-width="18" stroke-linecap="round"/>
+<g stroke="#14213D" stroke-width="25" stroke-linecap="round"><path d="M-42-38h84M-42 10h84M-42 58h84M-42 106h84"/></g><g stroke="#F6C343" stroke-width="13" stroke-linecap="round"><path d="M-42-38h84M-42 10h84M-42 58h84M-42 106h84"/></g>
+</g>
+<text x="1460" y="515" text-anchor="middle" class="display" font-size="38">Stuck? Build a way.</text>
+<text x="1240" y="568" class="bold" font-size="29">Learn it:</text>
+<text x="1240" y="605" class="body" font-size="28"><tspan x="1240">If it doesn't break the laws of</tspan><tspan x="1240" dy="35">physics, it can be solved.</tspan></text>
+<rect x="1232" y="668" width="456" height="105" rx="18" fill="#DDF3E9" stroke="#58B09C" stroke-width="5"/>
+<text x="1252" y="702" class="bold" font-size="26">Example:</text>
+<text x="1252" y="736" class="body" font-size="26"><tspan x="1252">Planes and rockets once seemed</tspan><tspan x="1252" dy="32">impossible.</tspan></text>
+<text x="1240" y="817" class="bold" font-size="29">Try it:</text>
+<text x="1240" y="854" class="body" font-size="27"><tspan x="1240">Ask: “Does this break physics?</tspan><tspan x="1240" dy="34">No? Then let's find a way.”</tspan></text>
+</g>
 
-  <!-- 3 Ladder (upper right) -->
-  <g transform="translate(1455 560)">
-    <g filter="url(#softShadow)">
-      <rect x="-260" y="-46" width="520" height="92" rx="46" class="white ol"/>
-      <circle cx="-254" cy="0" r="34" class="red ol"/>
-      <text x="-254" y="13" text-anchor="middle" class="num" font-size="38">3</text>
-      <text x="16" y="14" text-anchor="middle" class="label" font-size="36">Stuck? Build a way.</text>
-    </g>
-    <g class="white ol">
-      <path d="M-178 150q0-34 34-34q10-26 42-26q30 0 40 28q30 2 30 32z"/>
-      <path d="M150 214q0-28 28-28q8-22 36-22q26 0 32 24q24 2 24 26z"/>
-    </g>
-    <path d="M-176 428q42-72 86-24q40-80 86 0q34-54 80 20q30-44 84 4v44h-422z" class="grass ol"/>
-    <g>
-      <path d="M-44 118V430M44 118V430" fill="none" stroke="#14213D" stroke-width="40" stroke-linecap="round"/>
-      <path d="M-44 118V430M44 118V430" fill="none" stroke="#B66A2B" stroke-width="24" stroke-linecap="round"/>
-      <g stroke="#14213D" stroke-width="30" stroke-linecap="round"><path d="M-44 174H44M-44 234H44M-44 294H44M-44 354H44"/></g>
-      <g stroke="#F6C343" stroke-width="16" stroke-linecap="round"><path d="M-44 174H44M-44 234H44M-44 294H44M-44 354H44"/></g>
-    </g>
-    <text x="0" y="576" text-anchor="middle" class="body" font-size="29"><tspan x="0">If it doesn't break</tspan><tspan x="0" dy="39">the laws of physics,</tspan><tspan x="0" dy="39">it can be solved.</tspan></text>
-  </g>
+<!-- Central NOW button -->
+<g transform="translate(900 1025)" filter="url(#shadow)">
+<ellipse cy="70" rx="235" ry="84" fill="#14213D" opacity=".25"/>
+<path d="M-230 0v70c0 66 103 120 230 120s230-54 230-120V0z" fill="#2B4C9B" class="ol"/>
+<ellipse rx="230" ry="108" fill="#5D83D6" class="ol"/>
+<path d="M-184-25v39c0 56 82 101 184 101s184-45 184-101v-39z" fill="url(#buttonSide)" class="ol"/>
+<ellipse cy="-25" rx="184" ry="96" fill="url(#buttonTop)" class="ol"/>
+<ellipse cx="-45" cy="-58" rx="72" ry="21" fill="#FFD7CF" opacity=".55" transform="rotate(-9)"/>
+<text x="0" y="2" text-anchor="middle" fill="#FFFDF7" stroke="#8C2A18" stroke-width="6" paint-order="stroke" font-family="'Arial Rounded MT Bold','Fredoka','DejaVu Sans',Arial,sans-serif" font-size="91" font-weight="900">NOW!</text>
+</g>
 
-  <!-- Central button -->
-  <g transform="translate(900 1180)" filter="url(#shadow)">
-    <ellipse cx="0" cy="134" rx="258" ry="118" fill="#0E1730"/>
-    <path d="M-265 26v113c0 80 119 145 265 145s265-65 265-145V26z" fill="url(#metal)" class="ol"/>
-    <ellipse cx="0" cy="25" rx="265" ry="145" fill="#5D83D6" class="ol"/>
-    <ellipse cx="0" cy="15" rx="214" ry="117" fill="#8C2A18" class="ol"/>
-    <path d="M-214-30v45c0 66 96 120 214 120s214-54 214-120v-45z" fill="url(#buttonSide)" class="ol"/>
-    <ellipse cx="0" cy="-31" rx="214" ry="117" fill="url(#buttonTop)" class="ol"/>
-    <ellipse cx="-52" cy="-73" rx="86" ry="28" fill="#FFD5CC" opacity=".48" transform="rotate(-10)"/>
-    <text x="0" y="7" text-anchor="middle" fill="#FFFDF7" stroke="#8C2A18" stroke-width="7" paint-order="stroke" font-family="'Arial Rounded MT Bold','Fredoka','Baloo 2','Liberation Sans','DejaVu Sans',Arial,sans-serif" font-size="104" font-weight="900">NOW!</text>
-  </g>
+<!-- Card 4 -->
+<g>
+<rect x="80" y="1145" width="775" height="545" rx="34" class="paper ol" filter="url(#shadow)"/>
+<circle cx="130" cy="1195" r="30" class="red ol"/><text x="130" y="1207" text-anchor="middle" class="whiteText" font-size="34">4</text>
+<!-- suspension bridge -->
+<g transform="translate(468 1235)">
+<path d="M-245 122q120 24 245 24t245-24v66q-245 58-490 0z" class="water ol"/>
+<path d="M-188-28v148M188-28v148" stroke="#F25C42" stroke-width="26" stroke-linecap="round"/>
+<path d="M-211-8h46M165-8h46" stroke="#F25C42" stroke-width="25" stroke-linecap="round"/>
+<path d="M-245 95h490" stroke="#14213D" stroke-width="25" stroke-linecap="round"/>
+<path d="M-188-18Q0 184 188-18" fill="none" class="thin"/>
+<g stroke="#14213D" stroke-width="6"><path d="M-145 28v67M-96 58v37M-48 80v15M0 88v7M48 80v15M96 58v37M145 28v67"/></g>
+<path d="M-245 151q31-45 64-13q32-48 72 12zM245 151q-31-45-64-13q-32-48-72 12z" class="mint ol"/>
+</g>
+<text x="468" y="1460" text-anchor="middle" class="display" font-size="37"><tspan x="468">No adults. No normal.</tspan><tspan x="468" dy="43">Only now.</tspan></text>
+<text x="120" y="1565" class="bold" font-size="29">Learn it:</text>
+<text x="255" y="1565" class="body" font-size="28"><tspan x="255">No grown-up has all the answers.</tspan><tspan x="255" dy="35">They were kids who started.</tspan></text>
+<text x="120" y="1650" class="bold" font-size="29">Try it:</text>
+<text x="235" y="1650" class="body" font-size="29">“What can I do before dinner?”</text>
+</g>
 
-  <!-- 4 Bridge (lower left) -->
-  <g transform="translate(352 1360)">
-    <g filter="url(#softShadow)">
-      <rect x="-250" y="-62" width="500" height="124" rx="60" class="white ol"/>
-      <circle cx="-244" cy="0" r="34" class="red ol"/>
-      <text x="-244" y="13" text-anchor="middle" class="num" font-size="38">4</text>
-      <text x="22" y="-6" text-anchor="middle" class="label" font-size="33"><tspan x="22">No adults. No normal.</tspan><tspan x="22" dy="40">Only now.</tspan></text>
-    </g>
-    <path d="M-250 360q120 34 250 34t250-34v70q-250 70-500 0z" class="water ol"/>
-    <path d="M-170 404q20-10 40 0M40 410q20-10 40 0" fill="none" stroke="#FFFDF7" stroke-width="7" stroke-linecap="round"/>
-    <path d="M-210 150V360M210 150V360" fill="none" stroke="#F25C42" stroke-width="30" stroke-linecap="round"/>
-    <path d="M-232 170h44M188 170h44" stroke="#F25C42" stroke-width="30" stroke-linecap="round"/>
-    <path d="M-250 320H250" fill="none" stroke="#14213D" stroke-width="30" stroke-linecap="round"/>
-    <path d="M-210 164Q0 402 210 164" fill="none" stroke="#14213D" stroke-width="10"/>
-    <g stroke="#14213D" stroke-width="8"><path d="M-160 238V320M-104 278V320M-52 302V320M4 310V320M60 302V320M112 278V320M164 238V320"/></g>
-    <path d="M-250 388q34-60 74-20q34-64 80 14z" class="mint ol"/>
-    <path d="M250 388q-34-60-74-20q-34-64-80 14z" class="mint ol"/>
-    <text x="0" y="478" text-anchor="middle" class="body" font-size="29"><tspan x="0">Nobody has it all figured out.</tspan><tspan x="0" dy="40">Start crossing.</tspan></text>
-  </g>
+<!-- Card 5 -->
+<g>
+<rect x="945" y="1145" width="775" height="545" rx="34" class="paper ol" filter="url(#shadow)"/>
+<circle cx="995" cy="1195" r="30" class="red ol"/><text x="995" y="1207" text-anchor="middle" class="whiteText" font-size="34">5</text>
+<!-- speech bubble -->
+<g transform="translate(1333 1235)"><path d="M-205-58q0-48 48-48h314q48 0 48 48V65q0 48-48 48H48l-82 59 14-59h-137q-48 0-48-48z" fill="#DDE8FF" class="ol"/><text x="0" y="35" text-anchor="middle" class="display" font-size="72">Why not?</text></g>
+<text x="1333" y="1460" text-anchor="middle" class="display" font-size="44">Why not?</text>
+<text x="985" y="1540" class="bold" font-size="29">Learn it:</text>
+<text x="1120" y="1540" class="body" font-size="29">Before “I can't,” ask “Who says?”</text>
+<text x="985" y="1628" class="bold" font-size="29">Try it:</text>
+<text x="1100" y="1628" class="body" font-size="29">Ask “Why not?” three times today.</text>
+</g>
 
-  <!-- 5 Why not (lower right) -->
-  <g transform="translate(1448 1330)">
-    <g filter="url(#softShadow)">
-      <rect x="-180" y="-46" width="360" height="92" rx="46" class="white ol"/>
-      <circle cx="-174" cy="0" r="34" class="red ol"/>
-      <text x="-174" y="13" text-anchor="middle" class="num" font-size="38">5</text>
-      <text x="22" y="15" text-anchor="middle" class="label" font-size="42">Why not?</text>
-    </g>
-    <path d="M-210 150q0-66 66-66h288q66 0 66 66v150q0 66-66 66H70l-96 72 16-72h-68q-66 0-66-66z" fill="#D9EBFF" class="ol"/>
-    <text x="0" y="214" text-anchor="middle" class="display" font-size="74"><tspan x="0">Why</tspan><tspan x="0" dy="78">not?</tspan></text>
-    <text x="0" y="476" text-anchor="middle" class="body" font-size="25"><tspan x="0">&#8220;I need permission&#8221; &#8594; Who says?</tspan><tspan x="0" dy="37">&#8220;It's too big&#8221; &#8594; What's the</tspan><tspan x="0" dy="37">smallest first step?</tspan><tspan x="0" dy="37">&#8220;Later&#8221; &#8594; Now.</tspan></text>
-  </g>
+<!-- Fill-in action box -->
+<g>
+<rect x="80" y="1725" width="1640" height="245" rx="36" fill="#FFF4C6" stroke="#14213D" stroke-width="10"/>
+<circle cx="1580" cy="1800" r="70" fill="#F25C42" opacity=".12"/><circle cx="1630" cy="1840" r="34" fill="#F6C343" opacity=".35"/>
+<text x="125" y="1787" class="display" font-size="47">My first press</text>
+<text x="125" y="1831" class="body" font-size="28">Nobody is going to press it for you. Choose one small start.</text>
+<text x="125" y="1890" class="bold" font-size="31">Today I will start:</text><path d="M430 1897H1625" class="thin" fill="none"/>
+<text x="125" y="1943" class="bold" font-size="31">My first tiny step:</text><path d="M455 1950H1625" class="thin" fill="none"/>
+</g>
 
-  <!-- Closing line, at least 100 units clear of the speech-bubble caption above -->
-  <g transform="translate(900 2082)">
-    <path d="M-590 28h-96M590 28h96M-635-13l-58-35M635-13l58-35M-635 69l-58 35M635 69l58 35" fill="none" stroke="#F6C343" stroke-width="16" stroke-linecap="round"/>
-    <text x="0" y="0" text-anchor="middle" class="display" font-size="82"><tspan x="0">Nobody is going to</tspan><tspan x="0" dy="88">press it for you.</tspan></text>
-  </g>
+<!-- Traps strip -->
+<g>
+<rect x="80" y="1995" width="1640" height="310" rx="34" fill="#14213D"/>
+<text x="900" y="2052" text-anchor="middle" class="whiteText" font-size="43">Don't get stuck!</text>
+<path d="M100 2072H1700" stroke="#F6C343" stroke-width="4"/>
+<g text-anchor="middle">
+<text x="250" y="2112" fill="#F6C343" font-family="DejaVu Sans,Arial" font-size="28" font-weight="800"><tspan x="250">“It's too big.”</tspan></text><text x="250" y="2160" class="whiteText" font-size="27"><tspan x="250">What's the smallest</tspan><tspan x="250" dy="34">first step?</tspan></text>
+<text x="575" y="2112" fill="#F6C343" font-family="DejaVu Sans,Arial" font-size="28" font-weight="800"><tspan x="575">“I need permission.”</tspan></text><text x="575" y="2160" class="whiteText" font-size="27"><tspan x="575">Who says?</tspan></text>
+<text x="900" y="2112" fill="#F6C343" font-family="DejaVu Sans,Arial" font-size="27" font-weight="800"><tspan x="900">“Everyone is doing it.”</tspan></text><text x="900" y="2160" class="whiteText" font-size="27"><tspan x="900">Normal gets</tspan><tspan x="900" dy="34">forgotten.</tspan></text>
+<text x="1225" y="2112" fill="#F6C343" font-family="DejaVu Sans,Arial" font-size="27" font-weight="800"><tspan x="1225">“What if it goes wrong?”</tspan></text><text x="1225" y="2160" class="whiteText" font-size="27"><tspan x="1225">Run the</tspan><tspan x="1225" dy="34">experiment.</tspan></text>
+<text x="1550" y="2112" fill="#F6C343" font-family="DejaVu Sans,Arial" font-size="28" font-weight="800"><tspan x="1550">“I'll do it later.”</tspan></text><text x="1550" y="2160" class="whiteText" font-size="27"><tspan x="1550">There's only now.</tspan></text>
+</g>
+<g stroke="#F25C42" stroke-width="5"><path d="M412 2090v180M737 2090v180M1062 2090v180M1387 2090v180"/></g>
+<g fill="#F25C42"><path d="M230 2263l20 20 20-20-20 42z"/><path d="M555 2263l20 20 20-20-20 42z"/><path d="M880 2263l20 20 20-20-20 42z"/><path d="M1205 2263l20 20 20-20-20 42z"/><path d="M1530 2263l20 20 20-20-20 42z"/></g>
+</g>
 
-  <!-- Enlarged print-readable credit footer -->
-  <g transform="translate(900 2300)">
-    <rect x="-792" y="-66" width="1584" height="132" rx="42" fill="#FFFDF7" stroke="#14213D" stroke-width="7"/>
-    <text x="0" y="-8" text-anchor="middle" class="small" font-size="37">Inspired by George Mack's 'High Agency in 30 Minutes' - highagency.com</text>
-    <text x="0" y="42" text-anchor="middle" class="small" font-size="27">Free to print and share - Made for the poidh High Agency bounty</text>
-  </g>
+<!-- Credit -->
+<g>
+<rect x="80" y="2325" width="1640" height="58" rx="25" fill="#FFFDF7" stroke="#14213D" stroke-width="5"/>
+<text x="900" y="2363" text-anchor="middle" class="bold" font-size="29">Inspired by George Mack's 'High Agency in 30 Minutes' - highagency.com</text>
+</g>
 </svg>
