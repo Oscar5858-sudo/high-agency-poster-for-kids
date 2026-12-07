@@ -1,14 +1,8 @@
 {
-  "name": "high-agency-poster-for-kids",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "build": "node scripts/build.mjs",
-    "check": "node scripts/check.mjs"
-  },
-  "dependencies": {
-    "pdfkit": "^0.15.0",
-    "sharp": "^0.33.5"
-  }
+  "name":"high-agency-poster-for-kids",
+  "version":"2.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node scripts/build.mjs","check":"node scripts/check.mjs"},
+  "dependencies":{"playwright":"^1.57.0","sharp":"^0.33.5"}
 }
