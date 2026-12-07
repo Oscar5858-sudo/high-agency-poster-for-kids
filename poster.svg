@@ -30,21 +30,23 @@
     <text x="0" y="18" text-anchor="middle" class="display" font-size="57">See what happens.</text>
   </g>
 
-  <!-- Dotted connecting rays from the NOW button, drawn first so art and text sit on top -->
-  <path class="ray" d="M900 1035L900 788"/>
+  <!-- Dotted connecting rays from the NOW button. Drawn first so art sits on top; endpoints kept clear of all text. -->
+  <path class="ray" d="M900 1030L900 852"/>
   <path class="ray" d="M772 1118L452 772"/>
   <path class="ray" d="M1028 1118L1452 772"/>
   <path class="ray" d="M778 1272L452 1512"/>
   <path class="ray" d="M1022 1272L1430 1512"/>
 
-  <!-- Background sparks -->
+  <!-- Background sparks, placed only in empty space -->
   <g stroke="#14213D" stroke-width="4" fill="#F6C343">
     <path d="M690 360l11 27 27 11-27 11-11 27-11-27-27-11 27-11z"/>
     <path d="M1118 360l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
     <path d="M196 980l10 25 25 10-25 10-10 25-10-25-25-10 25-10z"/>
     <path d="M1600 980l10 25 25 10-25 10-10 25-10-25-25-10 25-10z"/>
     <path d="M812 1744l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
-    <path d="M1210 1800l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+    <path d="M1060 1930l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+    <path d="M640 960l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+    <path d="M1160 960l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
   </g>
 
   <!-- 1 Lightbulb (top centre) -->
@@ -85,6 +87,7 @@
       <path d="M-26 300C-20 350-10 384 0 410C10 384 20 350 26 300Z" class="yellow ol"/>
       <path d="M-12 304C-8 338-4 360 0 380C4 360 8 338 12 304Z" class="red"/>
     </g>
+    <g stroke="#F6C343" stroke-width="11" stroke-linecap="round"><path d="M-130 300h-50M-120 350h-70M130 300h50M120 350h70"/></g>
     <g class="white ol"><circle cx="-74" cy="476" r="34"/><circle cx="-24" cy="498" r="42"/><circle cx="32" cy="482" r="34"/><circle cx="80" cy="500" r="27"/></g>
     <text x="0" y="602" text-anchor="middle" class="body" font-size="31"><tspan x="0">Don't wait for life.</tspan><tspan x="0" dy="41">Go happen to it.</tspan></text>
   </g>
@@ -132,6 +135,7 @@
       <text x="22" y="-6" text-anchor="middle" class="label" font-size="33"><tspan x="22">No adults. No normal.</tspan><tspan x="22" dy="40">Only now.</tspan></text>
     </g>
     <path d="M-250 360q120 34 250 34t250-34v70q-250 70-500 0z" class="water ol"/>
+    <path d="M-170 404q20-10 40 0M40 410q20-10 40 0" fill="none" stroke="#FFFDF7" stroke-width="7" stroke-linecap="round"/>
     <path d="M-210 150V360M210 150V360" fill="none" stroke="#F25C42" stroke-width="30" stroke-linecap="round"/>
     <path d="M-232 170h44M188 170h44" stroke="#F25C42" stroke-width="30" stroke-linecap="round"/>
     <path d="M-250 320H250" fill="none" stroke="#14213D" stroke-width="30" stroke-linecap="round"/>
@@ -155,7 +159,7 @@
     <text x="0" y="476" text-anchor="middle" class="body" font-size="25"><tspan x="0">&#8220;I need permission&#8221; &#8594; Who says?</tspan><tspan x="0" dy="37">&#8220;It's too big&#8221; &#8594; What's the</tspan><tspan x="0" dy="37">smallest first step?</tspan><tspan x="0" dy="37">&#8220;Later&#8221; &#8594; Now.</tspan></text>
   </g>
 
-  <!-- Closing line, kept well clear of the speech-bubble caption above -->
+  <!-- Closing line, at least 100 units clear of the speech-bubble caption above -->
   <g transform="translate(900 2082)">
     <path d="M-590 28h-96M590 28h96M-635-13l-58-35M635-13l58-35M-635 69l-58 35M635 69l58 35" fill="none" stroke="#F6C343" stroke-width="16" stroke-linecap="round"/>
     <text x="0" y="0" text-anchor="middle" class="display" font-size="82"><tspan x="0">Nobody is going to</tspan><tspan x="0" dy="88">press it for you.</tspan></text>
